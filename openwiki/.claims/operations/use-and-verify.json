@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:439580dcb1f53be5e8402c7fe384ff225093237d2f21e074bb86cb8905e47dcb",
+  "claims": [
+    {
+      "id": "claim_77e0439ca12b489095a2b1d514c7a4d7",
+      "statement": "The maintained README describes standalone operation; testing records retain separate execution evidence and limitations.",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:b361badfda6014df33bbb93a2a7a6821b066163e2579ad5f84f6735938c232e3"
+        },
+        {
+          "resource": "repo://docs/testing.md",
+          "version": "repo-file-v1:sha256:1a19528ff83695641bf85bd93a0048770149d6ff171a45e8c04aef0feddbb14f"
+        }
+      ]
+    },
+    {
+      "id": "claim_9f0d3a950594447e9d4564af95be02c9",
+      "statement": "Maintained repository notes route to canonical sources and the review contract requires candidate evidence, explained changes, draft fixes and human integration review without granting runtime permissions.",
+      "evidence": [
+        {
+          "resource": "repo://REPO-NOTES.md",
+          "version": "repo-file-v1:sha256:05e0f0dac21e0ffec77c2c6704718f685f424451197ddce4137f285ed8b1a693"
+        },
+        {
+          "resource": "repo://REVIEW.md",
+          "version": "repo-file-v1:sha256:3d7d5f3f34b12263fb8c4fe9314fa12da039f55bd13fb86138b4bcf7fb8fca9a"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-19T15:42:15.743Z"
+  }
+}

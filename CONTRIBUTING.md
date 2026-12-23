@@ -30,3 +30,16 @@ Windows x64 is the distributed runtime target. Ubuntu CI validates build/test be
 [Directory.Build.props](Directory.Build.props) owns product version metadata. Dependency versions are independent pins. The [release checklist](RELEASE_CHECKLIST.md) and [packaging guide](docs/PACKAGING.md) define clean-tree qualification, exact-artifact hashes, signing disclosure, normal integration, and immutable tags/assets. Generated artifacts stay below ignored `artifacts/`; do not commit installers, local user content, audio, or secrets.
 
 For a bug report, include the release version, Windows version, reproduction steps, expected behavior, actual behavior, and sanitized diagnostics when useful. Review screenshots and **Copy safe diagnostics** output before sharing. Avoid personal paths, names, content, queries, voice recordings, transcripts, or Connected secrets. See [security and privacy](docs/SECURITY-PRIVACY.md).
+
+## Manual release-testing issue
+
+During release preparation, prepare or update one release-testing issue from
+[`.github/ISSUE_TEMPLATE/release-manual-testing.md`](.github/ISSUE_TEMPLATE/release-manual-testing.md)
+and the [manual test definitions](docs/manual-release-testing.md). Review affected definitions whenever
+user-visible behavior changes; do not create a new issue for every development
+task. Keep exact candidate/package/source/hash and environment above one status
+table. The issue owns execution results; repository documents own procedures.
+Preserve prior-candidate evidence, identify affected retests, and keep automated
+evidence and owner approvals separate from human acceptance. Unresolved inherited
+requirements need explicit scope decisions, not silent removal. Templates and
+unpublished drafts are preparation only; publishing an issue requires authorization.
