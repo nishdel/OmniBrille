@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:52d8faa584db9829e7806aa100f794d0ff8e98cfce8025840d1f213ed961f503",
+  "claims": [
+    {
+      "id": "claim_efd514a6ca7247c193ac7d581e27ca2d",
+      "statement": "Standalone mode reads an explicitly selected folder through its filesystem provider. Connected Structure/Context/Hybrid presentation uses the Explorer Protocol boundary and server-authorized snapshots. OmniBrille owns navigation, bounded scene/list presentation and optional local voice input. The external host owns scanning, indexing and persistent intelligence; the client does not infer or persist connected identities.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md",
+          "version": "repo-file-v1:sha256:8d32c88fa74b42573137ca4ca528de0c9865a5357876dcc84ba9358f97cc831c"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-19T15:42:15.743Z"
+  }
+}

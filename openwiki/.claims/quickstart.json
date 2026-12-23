@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:20ee4fb4149c592d180471c5bb9cc9a718fa6707f8a63b7ba141394371095e44",
+  "claims": [
+    {
+      "id": "claim_c556a4e59efd4b51848f6c44e2acd78f",
+      "statement": "OmniBrille presents a selected folder as a bounded spatial graph with a synchronized accessible list. Back, Up, Root and Trail have distinct meanings. It remains an independent standalone application; connected presentation is a separate compatibility-dependent mode.",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:b361badfda6014df33bbb93a2a7a6821b066163e2579ad5f84f6735938c232e3"
+        },
+        {
+          "resource": "repo://docs/architecture.md",
+          "version": "repo-file-v1:sha256:8d32c88fa74b42573137ca4ca528de0c9865a5357876dcc84ba9358f97cc831c"
+        }
+      ]
+    },
+    {
+      "id": "claim_d18cc857ae304930934cb1ff39744590",
+      "statement": "Maintained repository notes route to canonical sources and the review contract requires candidate evidence, explained changes, draft fixes and human integration review without granting runtime permissions.",
+      "evidence": [
+        {
+          "resource": "repo://REPO-NOTES.md",
+          "version": "repo-file-v1:sha256:05e0f0dac21e0ffec77c2c6704718f685f424451197ddce4137f285ed8b1a693"
+        },
+        {
+          "resource": "repo://REVIEW.md",
+          "version": "repo-file-v1:sha256:3d7d5f3f34b12263fb8c4fe9314fa12da039f55bd13fb86138b4bcf7fb8fca9a"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-19T15:42:15.743Z"
+  }
+}
